@@ -1,0 +1,22 @@
+<div class="flex flex-col items-center justify-center h-screen bg-gray-100">
+  <div class="bg-white p-8 rounded-xl shadow-md w-80">
+    <h2 class="text-2xl font-bold text-center mb-4">Bienvenido 👋</h2>
+    <p class="text-gray-600 text-center mb-6">
+      Escribe tu nombre para entrar al chat
+    </p>
+
+    <input
+      [(ngModel)]="username"
+      type="text"
+      placeholder="Introduce tu nombre"
+      class="w-full border border-gray-300 p-2 rounded mb-4 focus:ring-2 focus:ring-blue-500 outline-none"
+    />
+
+    <button
+      (click)="enterChat()"
+      class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 rounded transition"
+    >
+      Entrar
+    </button>
+  </div>
+</div>

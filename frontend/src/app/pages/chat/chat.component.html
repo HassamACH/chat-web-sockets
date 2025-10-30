@@ -1,0 +1,31 @@
+<div class="p-6 max-w-lg mx-auto">
+    <button
+        (click)="logout()"
+        class="bg-red-600 px-4 py-1 rounded hover:bg-red-700 text-white"
+    >
+        Salir
+    </button>
+    <h2 class="text-xl font-bold mb-2 text-center">Sala: {{ room }}</h2>
+    <p class="text-gray-500 text-center mb-4">Usuario: {{ username }}</p>
+
+    <div class="border rounded-lg p-4 h-64 overflow-y-auto bg-gray-50 mb-4">
+        <div *ngFor="let msg of messages" class="mb-2">
+            <strong>{{ msg.sender }}:</strong> {{ msg.text }}
+        </div>
+    </div>
+
+    <div class="flex gap-2">
+        <input
+            type="text"
+            [(ngModel)]="newMessage"
+            placeholder="Escribe un mensaje..."
+            class="flex-1 border p-2 rounded"
+        />
+        <button
+            (click)="sendMessage()"
+            class="bg-blue-600 text-white px-4 rounded"
+        >
+            Enviar
+        </button>
+    </div>
+</div>
